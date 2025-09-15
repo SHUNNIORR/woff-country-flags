@@ -1,0 +1,68 @@
+@font-face {
+  font-family: 'flagpaises';
+  src:
+    url('fonts/flagpaises.ttf?4j3ebw') format('truetype'),
+    url('fonts/flagpaises.woff?4j3ebw') format('woff'),
+    url('fonts/flagpaises.svg?4j3ebw#flagpaises') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+.ico {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'flagpaises' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.ico-gb .path1:before {
+  content: "\e903";
+  color: rgb(238, 238, 238);
+}
+.ico-gb .path2:before {
+  content: "\e904";
+  margin-left: -1em;
+  color: rgb(0, 82, 180);
+}
+.ico-gb .path3:before {
+  content: "\e905";
+  margin-left: -1em;
+  color: rgb(216, 0, 39);
+}
+.ico-gb .path4:before {
+  content: "\e906";
+  margin-left: -1em;
+  color: rgb(216, 0, 39);
+}
+.ico-cn .path1:before {
+  content: "\e907";
+  color: rgb(216, 0, 39);
+}
+.ico-cn .path2:before {
+  content: "\e908";
+  margin-left: -1em;
+  color: rgb(255, 218, 68);
+}
+.ico-co .path1:before {
+  content: "\e900";
+  color: rgb(216, 0, 39);
+}
+.ico-co .path2:before {
+  content: "\e901";
+  margin-left: -1em;
+  color: rgb(0, 82, 180);
+}
+.ico-co .path3:before {
+  content: "\e902";
+  margin-left: -1em;
+  color: rgb(255, 218, 68);
+}
